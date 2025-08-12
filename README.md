@@ -1,4 +1,7 @@
-. Summary of Insights & Recommendations
+##  Data visualization and storytelling
+* Dataset: Supplementary sales weekly
+ 
+ Summary of Insights & Recommendations
 - BCAA is the highest revenue-generating product.
 - Weekly revenue trends are consistent with strategic peaks.
 - Vitamins and Proteins dominate category sales.
